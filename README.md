@@ -1,34 +1,19 @@
 # Hi, I'm Mohan Rathod
 
-Final-year **B.E. Computer Science Engineering (AI & ML)** student at SSPMCOE, Kankavli (Mumbai University), graduating in 2027. My first career goal is to become a **Software Engineer**, and I am currently learning Python and web development fundamentals.
+I'm a final-year **B.E. Computer Science and Engineering (AI & ML)** student at SSPMCOE, Kankavli (University of Mumbai), graduating in **2027**. I'm pursuing a career in **software engineering**, with a focus on computer vision and web development.
 
-Alongside my studies, I create AI-generated cinematic mythology reels and long-form stories, and I build websites for my own projects.
+[Live portfolio](https://mrportfolio-mu.vercel.app) · [Portfolio source code](https://github.com/mohanrathodmr/portfolio) · [LinkedIn](https://www.linkedin.com/in/mohan-rathod-06mr)
 
-## What I Do
+## Software projects
 
-- **AI video creation** — photorealistic mythology reels with consistent characters, published on Instagram at [@ungraduate_aistudio](https://www.instagram.com/ungraduate_aistudio)
-- **YouTube storytelling** — Hindi mythology "untold story" videos on [Katha Rahasya](https://www.youtube.com/@KathaRahasyaOfficialAI)
-- **Websites** — premium, animated landing pages and course websites
-- **Learning software development** — Python from the basics, plus HTML, CSS and JavaScript
+For **CamTrack**, my final-year project, I'm building a system that records attendance in class and logs hostel entries and exits. It combines face recognition with a liveness check to help prevent check-ins using a photo.
 
-## Projects
+My **3D portfolio** brings my interest in camera work to the web. As you scroll, a virtual camera moves through a temple at night. On narrow screens, [the camera pulls back](https://github.com/mohanrathodmr/portfolio/blob/882a007861cc1ddca24286cca89d0cb21ae6bb80/public/landing-pages/kage.html#L4791-L4831) to keep the gate in frame. I built the site with React, TypeScript, Vite and Three.js.
 
-- **CamTrack** — my final-year project: a face-recognition based student attendance and hostel entry/exit tracking system with liveness detection
-- **AI Reels & Short Film Mastery** — a beginner course website I designed and built for teaching AI reel creation
-- **Portfolio website** — [mrportfolio-mu.vercel.app](https://mrportfolio-mu.vercel.app), built with React, TypeScript and Vite
-- **Browser games** — small playable games built for the web
+I also build small browser games. I'm learning Python, HTML, CSS, JavaScript and Git.
 
-## Skills
+## AI filmmaking
 
-- AI video generation and prompt engineering
-- Character consistency and cinematic scene design for AI reels
-- HTML, CSS, JavaScript (learning)
-- Python (learning)
-- Git and GitHub (learning)
+I create AI reels about Indian mythology for [UnGraduate AI Studio](https://www.instagram.com/ungraduate_aistudio) and tell longer stories in Hindi on [Katha Rahasya](https://www.youtube.com/@KathaRahasyaOfficialAI). One challenge I enjoy is keeping the same character recognizable from a close-up to a wide shot.
 
-## Links
-
-- Portfolio: https://mrportfolio-mu.vercel.app
-- LinkedIn: https://www.linkedin.com/in/mohan-rathod-06mr
-- Instagram: https://www.instagram.com/ungraduate_aistudio
-- YouTube: https://www.youtube.com/@KathaRahasyaOfficialAI
+I designed and built the website for **AI Reels & Short Film Mastery**, a beginner course on making AI videos.
